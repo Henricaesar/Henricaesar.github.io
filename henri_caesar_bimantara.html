@@ -1,0 +1,1882 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Henri Caesar Bimantara | Business Analyst &amp; ERP Implementation</title>
+  <meta name="description" content="Executive portfolio of Henri Caesar Bimantara. Business Analyst specializing in Business Process Management, ERPNext Implementation, Process Improvement, and Operational Data Analysis." />
+  <meta name="keywords" content="Henri Caesar Bimantara, Business Analyst, Business Process Management, BPM, ERPNext Implementation, Process Improvement, Operational Data Analysis, Bekasi, Jakarta" />
+  <meta name="author" content="Henri Caesar Bimantara" />
+  <link rel="canonical" href="https://henricaesar.github.io/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Henri Caesar Bimantara | Making Complex Operations Work Better." />
+  <meta property="og:description" content="Bridging business processes, technology, and operational excellence across EPC, manufacturing, and supply chain environments." />
+  <meta property="og:url" content="https://henricaesar.github.io/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-ivory: #F7F5EF;
+      --bg-ivory-alt: #F1EEE6;
+      --bg-sage-tint: #EEF0EC;
+      --sage: #82917A;
+      --sage-deep: #5E6C57;
+      --gold: #B99A62;
+      --gold-soft: rgba(185, 154, 98, 0.35);
+      --charcoal: #292D29;
+      --slate: #525852;
+      --slate-light: #6C726C;
+      --hairline: #DCD8CE;
+      --hairline-strong: rgba(41, 45, 41, 0.24);
+
+      --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      --font-mono: 'DM Mono', monospace;
+
+      --container-max: 1180px;
+      --gutter: clamp(1.25rem, 4vw, 3rem);
+      --section-space: clamp(3.75rem, 6.5vw, 5.75rem);
+      --radius: 2px;
+      --ease: 220ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      font-size: 16px;
+      background-color: var(--bg-ivory);
+      color: var(--charcoal);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background-color: var(--bg-ivory);
+      color: var(--charcoal);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    ::selection {
+      background-color: var(--sage);
+      color: var(--bg-ivory);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      background: none;
+      border: none;
+      color: inherit;
+      cursor: pointer;
+    }
+
+    ul, ol {
+      list-style: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--gold);
+      outline-offset: 3px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin-inline: auto;
+      padding-inline: var(--gutter);
+    }
+
+    section {
+      padding-block: var(--section-space);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .section-head {
+      margin-bottom: clamp(2rem, 3.8vw, 2.75rem);
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .section-label {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 0.65rem;
+    }
+
+    .section-label::before {
+      content: "";
+      width: 1.5rem;
+      height: 1px;
+      background-color: var(--gold);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.1vw, 2.45rem);
+      font-weight: 600;
+      line-height: 1.16;
+      letter-spacing: -0.025em;
+      color: var(--charcoal);
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: opacity 500ms var(--ease), transform 500ms var(--ease);
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
+
+    /* Sticky Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background-color: rgba(247, 245, 239, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 4.5rem;
+      gap: 1.5rem;
+    }
+
+    .brand-name {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--charcoal);
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 1.85rem;
+    }
+
+    @media (min-width: 920px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--slate);
+      padding-block: 0.25rem;
+      border-bottom: 1px solid transparent;
+      transition: color var(--ease), border-color var(--ease);
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--charcoal);
+      border-bottom-color: var(--gold);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    .btn-header-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.45rem;
+      padding: 0.62rem 1.15rem;
+      background-color: var(--charcoal);
+      color: var(--bg-ivory);
+      border: 1px solid var(--charcoal);
+      border-radius: var(--radius);
+      font-size: 0.8125rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      transition: background-color var(--ease), border-color var(--ease);
+    }
+
+    .btn-header-cta:hover {
+      background-color: var(--sage-deep);
+      border-color: var(--gold);
+    }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.5rem;
+      height: 2.5rem;
+      border: 1px solid var(--hairline-strong);
+      border-radius: var(--radius);
+    }
+
+    @media (min-width: 920px) {
+      .menu-toggle {
+        display: none;
+      }
+    }
+
+    .mobile-nav {
+      position: fixed;
+      inset: 4.5rem 0 0 0;
+      background-color: var(--bg-ivory);
+      border-top: 1px solid var(--hairline);
+      padding: 2rem var(--gutter);
+      display: flex;
+      flex-direction: column;
+      gap: 0.25rem;
+      transform: translateX(100%);
+      visibility: hidden;
+      transition: transform 260ms var(--ease);
+      z-index: 75;
+    }
+
+    .mobile-nav.open {
+      transform: translateX(0);
+      visibility: visible;
+    }
+
+    .mobile-nav a {
+      padding-block: 0.95rem;
+      border-bottom: 1px solid var(--hairline);
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 500;
+    }
+
+    /* Section 1: Hero */
+    .hero {
+      padding-block: clamp(3.25rem, 6vw, 5.25rem);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2.25rem, 4.5vw, 3.75rem);
+      align-items: center;
+    }
+
+    @media (min-width: 980px) {
+      .hero-grid {
+        grid-template-columns: 1.22fr 0.78fr;
+      }
+    }
+
+    .hero-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      margin-bottom: 1.15rem;
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 4.8vw, 4.05rem);
+      font-weight: 600;
+      line-height: 1.07;
+      letter-spacing: -0.03em;
+      color: var(--charcoal);
+      margin-bottom: 1.25rem;
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.04rem, 1.35vw, 1.18rem);
+      color: var(--slate);
+      max-width: 54ch;
+      line-height: 1.6;
+      margin-bottom: 2rem;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.85rem 1.35rem;
+      margin-bottom: 2.5rem;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.55rem;
+      padding: 0.88rem 1.5rem;
+      background-color: var(--charcoal);
+      color: var(--bg-ivory);
+      border: 1px solid var(--charcoal);
+      border-radius: var(--radius);
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: background-color var(--ease), border-color var(--ease);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--sage-deep);
+      border-color: var(--gold);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.88rem 1.4rem;
+      background-color: var(--bg-sage-tint);
+      color: var(--charcoal);
+      border: 1px solid var(--sage);
+      border-radius: var(--radius);
+      font-size: 0.875rem;
+      font-weight: 500;
+      transition: background-color var(--ease), border-color var(--ease);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-ivory-alt);
+      border-color: var(--charcoal);
+    }
+
+    .hero-text-link {
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--charcoal);
+      padding-block: 0.45rem;
+      border-bottom: 1px solid var(--gold);
+      transition: color var(--ease), border-color var(--ease);
+    }
+
+    .hero-text-link:hover {
+      color: var(--sage-deep);
+      border-bottom-color: var(--charcoal);
+    }
+
+    /* Quick Recruiter Snapshot Bar */
+    .snapshot-bar {
+      display: grid;
+      grid-template-columns: 1fr;
+      border: 1px solid var(--hairline);
+      background-color: var(--bg-ivory-alt);
+      border-radius: var(--radius);
+    }
+
+    @media (min-width: 760px) {
+      .snapshot-bar {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .snapshot-cell {
+      padding: 1.15rem 1.25rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .snapshot-cell:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 760px) {
+      .snapshot-cell {
+        border-bottom: none;
+        border-right: 1px solid var(--hairline);
+      }
+      .snapshot-cell:last-child {
+        border-right: none;
+      }
+    }
+
+    .snapshot-label {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      margin-bottom: 0.35rem;
+    }
+
+    .snapshot-val {
+      font-family: var(--font-display);
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.4;
+    }
+
+    /* Hero Architectural SVG Diagram */
+    .diagram-frame {
+      background-color: var(--bg-sage-tint);
+      border: 1px solid var(--hairline);
+      border-top: 2px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+    }
+
+    .diagram-caption {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      margin-bottom: 0.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .diagram-svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    /* Section 2: About */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: clamp(2rem, 4vw, 3.5rem);
+      align-items: start;
+    }
+
+    @media (min-width: 900px) {
+      .about-grid {
+        grid-template-columns: 1.35fr 0.65fr;
+      }
+    }
+
+    .about-copy {
+      display: flex;
+      flex-direction: column;
+      gap: 1.2rem;
+      font-size: 1.04rem;
+      color: var(--slate);
+    }
+
+    .about-copy p:first-child {
+      color: var(--charcoal);
+      font-weight: 500;
+    }
+
+    .principle-box {
+      background-color: var(--bg-sage-tint);
+      border: 1px solid var(--hairline);
+      border-left: 3px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+    }
+
+    .principle-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      margin-bottom: 0.6rem;
+    }
+
+    .principle-quote {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--charcoal);
+      margin-bottom: 0.75rem;
+    }
+
+    .principle-note {
+      font-size: 0.9rem;
+      color: var(--slate);
+      line-height: 1.55;
+    }
+
+    /* Section 3: Experience & Education */
+    .career-stack {
+      display: flex;
+      flex-direction: column;
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      background-color: var(--bg-ivory);
+    }
+
+    .career-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .career-row:last-child {
+      border-bottom: none;
+    }
+
+    @media (min-width: 860px) {
+      .career-row {
+        grid-template-columns: 320px 1fr;
+      }
+    }
+
+    .career-org-col {
+      padding: clamp(1.35rem, 2.5vw, 1.85rem);
+      background-color: var(--bg-ivory-alt);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    @media (min-width: 860px) {
+      .career-org-col {
+        border-bottom: none;
+        border-right: 1px solid var(--hairline);
+      }
+    }
+
+    .career-tag {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      margin-bottom: 0.35rem;
+    }
+
+    .career-org {
+      font-family: var(--font-display);
+      font-size: 1.22rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      line-height: 1.3;
+      margin-bottom: 0.35rem;
+    }
+
+    .career-role {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--slate);
+    }
+
+    .career-desc-col {
+      padding: clamp(1.35rem, 2.5vw, 1.85rem);
+      display: flex;
+      align-items: center;
+      font-size: 0.98rem;
+      color: var(--slate);
+      line-height: 1.65;
+    }
+
+    /* Section 4: Core Competencies */
+    .comp-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--hairline);
+      border-left: 1px solid var(--hairline);
+    }
+
+    @media (min-width: 680px) {
+      .comp-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1000px) {
+      .comp-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    .comp-card {
+      padding: clamp(1.4rem, 2.6vw, 1.85rem);
+      border-right: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background-color: var(--bg-ivory);
+      transition: background-color var(--ease);
+    }
+
+    .comp-card:hover {
+      background-color: var(--bg-ivory-alt);
+    }
+
+    .comp-title {
+      font-family: var(--font-display);
+      font-size: 1.06rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      padding-bottom: 0.75rem;
+      margin-bottom: 0.9rem;
+      border-bottom: 1px solid var(--gold-soft);
+    }
+
+    .comp-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+
+    .comp-list li {
+      font-size: 0.92rem;
+      color: var(--slate);
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+
+    .comp-list li::before {
+      content: "";
+      width: 4px;
+      height: 4px;
+      background-color: var(--sage);
+      flex-shrink: 0;
+      transform: translateY(-2px);
+    }
+
+    /* Section 5: Selected Work */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 1.75rem;
+    }
+
+    .filter-btn {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.5rem 0.95rem;
+      border: 1px solid var(--hairline);
+      background-color: var(--bg-ivory);
+      color: var(--slate);
+      border-radius: var(--radius);
+      transition: background-color var(--ease), color var(--ease), border-color var(--ease);
+    }
+
+    .filter-btn:hover {
+      border-color: var(--sage);
+      color: var(--charcoal);
+    }
+
+    .filter-btn.active {
+      background-color: var(--charcoal);
+      border-color: var(--charcoal);
+      color: var(--bg-ivory);
+    }
+
+    .work-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .work-card {
+      background-color: var(--bg-ivory);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      padding: clamp(1.35rem, 2.5vw, 1.85rem);
+      transition: border-color var(--ease), background-color var(--ease);
+    }
+
+    .work-card:hover {
+      border-color: var(--sage);
+      background-color: var(--bg-ivory-alt);
+    }
+
+    .work-card.hidden {
+      display: none;
+    }
+
+    .work-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .work-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.18rem, 1.9vw, 1.42rem);
+      font-weight: 600;
+      color: var(--charcoal);
+    }
+
+    .work-status {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.68rem;
+      background-color: var(--bg-sage-tint);
+      border: 1px solid var(--sage);
+      color: var(--charcoal);
+      border-radius: var(--radius);
+    }
+
+    .work-status.gold {
+      background-color: rgba(185, 154, 98, 0.14);
+      border-color: var(--gold);
+    }
+
+    .work-summary {
+      font-size: 0.96rem;
+      color: var(--slate);
+      max-width: 76ch;
+      line-height: 1.6;
+    }
+
+    /* Section 6: Working Approach & Enabling Tools */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      border-top: 1px solid var(--hairline);
+      border-left: 1px solid var(--hairline);
+      margin-bottom: 2rem;
+    }
+
+    @media (min-width: 640px) {
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1040px) {
+      .steps-grid {
+        grid-template-columns: repeat(7, 1fr);
+      }
+    }
+
+    .step-cell {
+      padding: 1.25rem 1rem;
+      border-right: 1px solid var(--hairline);
+      border-bottom: 1px solid var(--hairline);
+      background-color: var(--bg-ivory);
+    }
+
+    .step-index {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 0.4rem;
+    }
+
+    .step-name {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      margin-bottom: 0.35rem;
+    }
+
+    .step-line {
+      font-size: 0.84rem;
+      color: var(--slate);
+      line-height: 1.45;
+    }
+
+    .tools-wrap {
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--hairline);
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    .tools-caption {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+    }
+
+    .tools-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.55rem;
+    }
+
+    .tool-pill {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: var(--charcoal);
+      padding: 0.45rem 0.9rem;
+      background-color: var(--bg-ivory-alt);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+    }
+
+    /* Section 7: Direct Contact & Recruiter CTA */
+    .contact-section {
+      background-color: var(--bg-ivory-alt);
+      border-bottom: none;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 2.25rem;
+    }
+
+    @media (min-width: 900px) {
+      .contact-grid {
+        grid-template-columns: 1fr 1.15fr;
+        align-items: start;
+      }
+    }
+
+    .contact-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin-bottom: 1rem;
+    }
+
+    .contact-sub {
+      font-size: 1rem;
+      color: var(--slate);
+      max-width: 46ch;
+    }
+
+    .contact-cards {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0.85rem;
+    }
+
+    @media (min-width: 600px) {
+      .contact-cards {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    .action-card {
+      background-color: var(--bg-ivory);
+      border: 1px solid var(--hairline);
+      border-radius: var(--radius);
+      padding: 1.25rem;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 0.9rem;
+      transition: border-color var(--ease);
+    }
+
+    .action-card:hover {
+      border-color: var(--sage);
+    }
+
+    .action-card.featured {
+      background-color: var(--bg-sage-tint);
+      border-color: var(--sage);
+      border-top: 2px solid var(--gold);
+    }
+
+    .action-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--sage-deep);
+      margin-bottom: 0.25rem;
+    }
+
+    .action-value {
+      font-family: var(--font-display);
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--charcoal);
+      word-break: break-word;
+    }
+
+    .action-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.6rem;
+    }
+
+    .btn-mini {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 0.45rem 0.85rem;
+      border: 1px solid var(--charcoal);
+      background-color: var(--charcoal);
+      color: var(--bg-ivory);
+      border-radius: var(--radius);
+      transition: background-color var(--ease), border-color var(--ease);
+    }
+
+    .btn-mini:hover {
+      background-color: var(--sage-deep);
+      border-color: var(--gold);
+    }
+
+    .btn-mini.outline {
+      background-color: var(--bg-ivory);
+      color: var(--charcoal);
+      border-color: var(--hairline-strong);
+    }
+
+    .btn-mini.outline:hover {
+      border-color: var(--charcoal);
+    }
+
+    /* Footer */
+    .site-footer {
+      background-color: var(--bg-ivory);
+      border-top: 1px solid var(--hairline);
+      padding-block: 1.75rem;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      font-size: 0.85rem;
+      color: var(--slate-light);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    .footer-links a:hover {
+      color: var(--charcoal);
+    }
+
+    /* Printable Executive CV Modal */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 110;
+      background-color: rgba(41, 45, 41, 0.52);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: clamp(1rem, 3vw, 2rem);
+    }
+
+    .modal-overlay.open {
+      display: flex;
+    }
+
+    .modal-box {
+      width: 100%;
+      max-width: 820px;
+      max-height: 90vh;
+      overflow-y: auto;
+      background-color: var(--bg-ivory);
+      border: 1px solid var(--charcoal);
+      border-top: 3px solid var(--gold);
+      padding: clamp(1.4rem, 3vw, 2.25rem);
+    }
+
+    .modal-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.25rem;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .cv-paper {
+      background-color: #FFFFFF;
+      border: 1px solid var(--hairline);
+      padding: clamp(1.4rem, 3vw, 2.1rem);
+    }
+
+    .cv-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 1rem;
+      padding-bottom: 1rem;
+      margin-bottom: 1.2rem;
+      border-bottom: 2px solid var(--charcoal);
+    }
+
+    .cv-title {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      font-weight: 700;
+    }
+
+    .cv-subtitle {
+      font-size: 0.85rem;
+      font-weight: 500;
+      color: var(--sage-deep);
+      margin-top: 0.25rem;
+    }
+
+    .cv-meta {
+      font-size: 0.8rem;
+      color: var(--slate);
+      line-height: 1.6;
+    }
+
+    .cv-sec {
+      margin-bottom: 1.15rem;
+    }
+
+    .cv-sec-title {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--charcoal);
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 0.28rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .cv-bullets {
+      display: flex;
+      flex-direction: column;
+      gap: 0.42rem;
+      font-size: 0.86rem;
+      color: var(--slate);
+    }
+
+    .cv-bullets li {
+      display: flex;
+      gap: 0.5rem;
+      align-items: baseline;
+    }
+
+    .cv-bullets li::before {
+      content: "•";
+      color: var(--gold);
+    }
+
+    .cv-grid-two {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    @media (min-width: 640px) {
+      .cv-grid-two {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .toast-msg {
+      position: fixed;
+      bottom: 1.5rem;
+      right: 1.5rem;
+      z-index: 140;
+      background-color: var(--charcoal);
+      color: var(--bg-ivory);
+      border-left: 3px solid var(--gold);
+      padding: 0.8rem 1.2rem;
+      font-size: 0.85rem;
+      opacity: 0;
+      transform: translateY(8px);
+      pointer-events: none;
+      transition: opacity 220ms ease, transform 220ms ease;
+    }
+
+    .toast-msg.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media print {
+      body * {
+        visibility: hidden;
+      }
+      #cvModal, #cvModal * {
+        visibility: visible;
+      }
+      #cvModal {
+        position: absolute;
+        inset: 0;
+        background: #FFFFFF;
+        padding: 0;
+        display: block !important;
+      }
+      #cvModal .modal-box {
+        border: none;
+        max-width: 100%;
+        max-height: none;
+        padding: 0;
+        overflow: visible;
+      }
+      #cvModal .no-print {
+        display: none !important;
+      }
+      .cv-paper {
+        border: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-bar">
+      <a href="#top" class="brand-name">Henri Caesar Bimantara</a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#competencies" class="nav-link">Competencies</a>
+        <a href="#work" class="nav-link">Selected Work</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="https://www.linkedin.com/in/henri-caesar-bimantara-b78064248" target="_blank" rel="noopener noreferrer" class="btn-header-cta">
+          <span>Connect on LinkedIn</span>
+          <span aria-hidden="true">&nearr;</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileNav" aria-label="Open Navigation">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <line x1="3" y1="7" x2="21" y2="7"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="17" x2="21" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#competencies">Competencies</a>
+    <a href="#work">Selected Work</a>
+    <a href="#approach">Approach &amp; Tools</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="hero-kicker">Business Analyst &middot; BPM &middot; ERP Implementation &middot; Process Improvement</p>
+          <h1 class="hero-title">Making Complex Operations Work Better.</h1>
+          <p class="hero-subtitle">
+            Bridging business processes, technology, and operational excellence across EPC, manufacturing, and supply chain environments.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="https://www.linkedin.com/in/henri-caesar-bimantara-b78064248" target="_blank" rel="noopener noreferrer" class="btn-primary">
+              <span>View LinkedIn Profile</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+            <a href="mailto:henricaesarb@gmail.com" class="btn-secondary">
+              <span>Email Direct</span>
+            </a>
+            <a href="#work" class="hero-text-link">Selected Work</a>
+          </div>
+
+          <!-- Quick Recruiter Snapshot Bar -->
+          <div class="snapshot-bar" aria-label="Recruiter Snapshot">
+            <div class="snapshot-cell">
+              <div class="snapshot-label">Current Focus</div>
+              <div class="snapshot-val">ERPNext Implementation &amp; Business Analysis at PT Prima Unggul Persada</div>
+            </div>
+            <div class="snapshot-cell">
+              <div class="snapshot-label">Operational Foundation</div>
+              <div class="snapshot-val">Warehouse, Inventory &amp; Logistics Management</div>
+            </div>
+            <div class="snapshot-cell">
+              <div class="snapshot-label">Location &amp; Availability</div>
+              <div class="snapshot-val">Greater Jakarta &amp; Bekasi, Indonesia &middot; Open to Opportunities</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Architectural Alignment SVG Diagram -->
+        <aside class="diagram-frame reveal" aria-label="Enterprise Operational Alignment Architecture">
+          <div class="diagram-caption">
+            <span>Alignment Model</span>
+            <span>Governance</span>
+          </div>
+          <svg class="diagram-svg" viewBox="0 0 380 350" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram showing People, Processes, Data, and Technology aligned under Business Objectives">
+            <rect x="1" y="1" width="378" height="348" fill="#F7F5EF" stroke="#DCD8CE" stroke-width="1"/>
+
+            <!-- Top Objective Header -->
+            <rect x="28" y="24" width="324" height="54" fill="#EEF0EC" stroke="#82917A" stroke-width="1"/>
+            <line x1="28" y1="24" x2="352" y2="24" stroke="#B99A62" stroke-width="2"/>
+            <text x="190" y="46" text-anchor="middle" fill="#5E6C57" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1.6">ENTERPRISE TARGET</text>
+            <text x="190" y="65" text-anchor="middle" fill="#292D29" font-family="Manrope, sans-serif" font-size="13.5" font-weight="600">Business Objectives</text>
+
+            <!-- Vertical Spine -->
+            <line x1="190" y1="78" x2="190" y2="274" stroke="#B99A62" stroke-width="1"/>
+            <line x1="98" y1="106" x2="282" y2="106" stroke="#DCD8CE" stroke-width="1"/>
+            <line x1="98" y1="106" x2="98" y2="244" stroke="#DCD8CE" stroke-width="1"/>
+            <line x1="282" y1="106" x2="282" y2="244" stroke="#DCD8CE" stroke-width="1"/>
+            <line x1="98" y1="244" x2="282" y2="244" stroke="#DCD8CE" stroke-width="1"/>
+
+            <!-- Node 1: People -->
+            <rect x="28" y="122" width="142" height="50" fill="#F7F5EF" stroke="#82917A" stroke-width="1"/>
+            <text x="99" y="143" text-anchor="middle" fill="#5E6C57" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2">STAKEHOLDERS</text>
+            <text x="99" y="160" text-anchor="middle" fill="#292D29" font-family="Manrope, sans-serif" font-size="12.5" font-weight="600">People</text>
+
+            <!-- Node 2: Processes -->
+            <rect x="210" y="122" width="142" height="50" fill="#F7F5EF" stroke="#82917A" stroke-width="1"/>
+            <text x="281" y="143" text-anchor="middle" fill="#5E6C57" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2">WORKFLOWS</text>
+            <text x="281" y="160" text-anchor="middle" fill="#292D29" font-family="Manrope, sans-serif" font-size="12.5" font-weight="600">Processes</text>
+
+            <!-- Node 3: Data -->
+            <rect x="28" y="188" width="142" height="50" fill="#F7F5EF" stroke="#82917A" stroke-width="1"/>
+            <text x="99" y="209" text-anchor="middle" fill="#5E6C57" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2">INTEGRITY</text>
+            <text x="99" y="226" text-anchor="middle" fill="#292D29" font-family="Manrope, sans-serif" font-size="12.5" font-weight="600">Data</text>
+
+            <!-- Node 4: Technology -->
+            <rect x="210" y="188" width="142" height="50" fill="#F7F5EF" stroke="#82917A" stroke-width="1"/>
+            <text x="281" y="209" text-anchor="middle" fill="#5E6C57" font-family="DM Mono, monospace" font-size="9" letter-spacing="1.2">ERP &amp; SYSTEMS</text>
+            <text x="281" y="226" text-anchor="middle" fill="#292D29" font-family="Manrope, sans-serif" font-size="12.5" font-weight="600">Technology</text>
+
+            <!-- Center Junction Point -->
+            <circle cx="190" cy="180" r="5" fill="#B99A62"/>
+
+            <!-- Bottom Outcome Box -->
+            <rect x="28" y="274" width="324" height="52" fill="#292D29"/>
+            <line x1="28" y1="274" x2="352" y2="274" stroke="#B99A62" stroke-width="2"/>
+            <text x="190" y="295" text-anchor="middle" fill="#B99A62" font-family="DM Mono, monospace" font-size="9.5" letter-spacing="1.6">MEASURED OUTCOME</text>
+            <text x="190" y="313" text-anchor="middle" fill="#F7F5EF" font-family="Manrope, sans-serif" font-size="13" font-weight="600">Operational Clarity &amp; Control</text>
+          </svg>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Section 2: About -->
+    <section id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Executive Summary</span>
+          <h2 class="section-title">Understanding Business Beyond Systems.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p>
+              Henri Caesar Bimantara is a Business Analyst specializing in Business Process Management, ERPNext implementation, and operational improvement. His approach is grounded in real shop-floor and supply chain execution, built from hands-on experience in warehouse, inventory, and logistics operations before expanding into enterprise system architecture.
+            </p>
+            <p>
+              Today, he bridges operational teams and technology across Engineering, Procurement, Construction, PPIC, Production, Warehouse, Logistics, and Finance &amp; Accounting. Rather than treating digital transformation as software deployment alone, he aligns people, business rules, data integrity, and standardized workflows to drive operational clarity.
+            </p>
+          </div>
+
+          <aside class="principle-box reveal" aria-label="Guiding Principle">
+            <div class="principle-kicker">Guiding Principle</div>
+            <p class="principle-quote">“No Data, No Decision.”</p>
+            <p class="principle-note">
+              Every system requirement, workflow rule, and operational improvement is anchored to validated transactional evidence.
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Experience & Education -->
+    <section id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Career Background</span>
+          <h2 class="section-title">Experience &amp; Academic Foundation.</h2>
+        </div>
+
+        <div class="career-stack reveal">
+          <article class="career-row">
+            <div class="career-org-col">
+              <div class="career-tag">Current Focus</div>
+              <h3 class="career-org">PT Prima Unggul Persada</h3>
+              <p class="career-role">ERP Implementation &amp; Business Analysis</p>
+            </div>
+            <div class="career-desc-col">
+              <p>
+                Leading cross-functional business requirements engineering, As-Is and To-Be process mapping, authorization matrix design, procurement-to-inventory integration, and post-Go-Live ERPNext stabilization across EPC and manufacturing operations.
+              </p>
+            </div>
+          </article>
+
+          <article class="career-row">
+            <div class="career-org-col">
+              <div class="career-tag">Operational Foundation</div>
+              <h3 class="career-org">Operational Supply Chain Foundation</h3>
+              <p class="career-role">Warehouse, Inventory &amp; Logistics</p>
+            </div>
+            <div class="career-desc-col">
+              <p>
+                Built practical domain mastery across manufacturing and distribution environments (including PT Kalden Indonesia, PT Buwon Vina Indonesia, and PT Indonesia Epson Industry), managing inventory accuracy, material flow, and daily operations on ERP, SAP, WMS, and CEISA platforms.
+              </p>
+            </div>
+          </article>
+
+          <article class="career-row">
+            <div class="career-org-col">
+              <div class="career-tag">Academic Background</div>
+              <h3 class="career-org">Universitas Pelita Bangsa</h3>
+              <p class="career-role">Information Technology</p>
+            </div>
+            <div class="career-desc-col">
+              <p>
+                Information Technology (Computer Systems, Networking, and Telecommunications), combining enterprise infrastructure knowledge with business systems analysis.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Core Competencies -->
+    <section id="competencies">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Core Competencies</span>
+          <h2 class="section-title">Functional &amp; Analytical Capabilities.</h2>
+        </div>
+
+        <div class="comp-grid reveal">
+          <article class="comp-card">
+            <h3 class="comp-title">Business Analysis</h3>
+            <ul class="comp-list">
+              <li>Requirements Engineering</li>
+              <li>Stakeholder Analysis</li>
+              <li>Gap Analysis</li>
+              <li>Business Rules</li>
+              <li>Business Case Development</li>
+            </ul>
+          </article>
+
+          <article class="comp-card">
+            <h3 class="comp-title">Business Process Management</h3>
+            <ul class="comp-list">
+              <li>End-to-End Process Mapping</li>
+              <li>As-Is and To-Be Design</li>
+              <li>SOP Development</li>
+              <li>Process Standardization</li>
+              <li>Governance</li>
+            </ul>
+          </article>
+
+          <article class="comp-card">
+            <h3 class="comp-title">ERP Implementation</h3>
+            <ul class="comp-list">
+              <li>ERPNext Configuration</li>
+              <li>Functional Specifications</li>
+              <li>Approval Matrices</li>
+              <li>Master Data Management</li>
+              <li>UAT and Go-Live Support</li>
+            </ul>
+          </article>
+
+          <article class="comp-card">
+            <h3 class="comp-title">Process Improvement</h3>
+            <ul class="comp-list">
+              <li>DMAIC</li>
+              <li>Root Cause Analysis</li>
+              <li>Bottleneck Identification</li>
+              <li>Continuous Improvement</li>
+              <li>KPI Definition</li>
+            </ul>
+          </article>
+
+          <article class="comp-card">
+            <h3 class="comp-title">Operational Data Analysis</h3>
+            <ul class="comp-list">
+              <li>Inventory Variance Analysis</li>
+              <li>Stock Ledger Reconciliation</li>
+              <li>Data Validation</li>
+              <li>Power BI</li>
+              <li>Operational Reporting</li>
+            </ul>
+          </article>
+
+          <article class="comp-card">
+            <h3 class="comp-title">Enterprise Operations</h3>
+            <ul class="comp-list">
+              <li>EPC &amp; Construction</li>
+              <li>Manufacturing &amp; PPIC</li>
+              <li>Procurement</li>
+              <li>Supply Chain</li>
+              <li>Warehouse &amp; Logistics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Selected Work -->
+    <section id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Selected Work</span>
+          <h2 class="section-title">Key Initiatives &amp; Frameworks.</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter Initiatives">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="implemented">Implemented Systems</button>
+          <button type="button" class="filter-btn" data-filter="process">Process Design</button>
+          <button type="button" class="filter-btn" data-filter="analytics">Analytics &amp; Framework</button>
+        </div>
+
+        <div class="work-list">
+          <article class="work-card reveal" data-category="implemented">
+            <div class="work-header">
+              <h3 class="work-title">Enterprise ERPNext Implementation &amp; Go-Live</h3>
+              <span class="work-status">Implemented</span>
+            </div>
+            <p class="work-summary">
+              End-to-end ERPNext deployment unifying cross-functional workflows, role-based approval matrices, and master data governance across core operational departments.
+            </p>
+          </article>
+
+          <article class="work-card reveal" data-category="process">
+            <div class="work-header">
+              <h3 class="work-title">EPC Business Process Integration</h3>
+              <span class="work-status">Process Design</span>
+            </div>
+            <p class="work-summary">
+              Cross-departmental workflow alignment connecting Business Development, Engineering, Procurement, Construction, PPIC, and Finance across RAB, RAP, APP, BOM, and project cost control.
+            </p>
+          </article>
+
+          <article class="work-card reveal" data-category="implemented">
+            <div class="work-header">
+              <h3 class="work-title">Procurement to Inventory Traceability</h3>
+              <span class="work-status">Implemented</span>
+            </div>
+            <p class="work-summary">
+              Standardized material lifecycle linking purchase requisitions, supplier quotations, purchase orders, goods receipts, and warehouse stock consumption in a single auditable flow.
+            </p>
+          </article>
+
+          <article class="work-card reveal" data-category="analytics">
+            <div class="work-header">
+              <h3 class="work-title">Inventory Analysis &amp; Operational Visibility</h3>
+              <span class="work-status">Analytical Practice</span>
+            </div>
+            <p class="work-summary">
+              Structured reconciliation of planned versus actual material usage, work order consumption, and stock ledger movements to surface inventory variances early.
+            </p>
+          </article>
+
+          <article class="work-card reveal" data-category="analytics">
+            <div class="work-header">
+              <h3 class="work-title">Business Analysis &amp; Process Improvement Framework</h3>
+              <span class="work-status gold">Methodology</span>
+            </div>
+            <p class="work-summary">
+              Reusable governance methodology integrating stakeholder discovery, As-Is and To-Be mapping, business rules, gap analysis, and KPI tracking for operational transformation.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Working Approach & Enabling Tools -->
+    <section id="approach">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-label">Approach &amp; Tools</span>
+          <h2 class="section-title">Structured Delivery, Practical Stack.</h2>
+        </div>
+
+        <ol class="steps-grid reveal">
+          <li class="step-cell">
+            <span class="step-index">01</span>
+            <h3 class="step-name">Discover</h3>
+            <p class="step-line">Clarify business context and stakeholder priorities.</p>
+          </li>
+          <li class="step-cell">
+            <span class="step-index">02</span>
+            <h3 class="step-name">Analyze</h3>
+            <p class="step-line">Evaluate existing workflows, data, and rules.</p>
+          </li>
+          <li class="step-cell">
+            <span class="step-index">03</span>
+            <h3 class="step-name">Define</h3>
+            <p class="step-line">Structure functional requirements and scope.</p>
+          </li>
+          <li class="step-cell">
+            <span class="step-index">04</span>
+            <h3 class="step-name">Design</h3>
+            <p class="step-line">Map To-Be processes and control matrices.</p>
+          </li>
+          <li class="step-cell">
+            <span class="step-index">05</span>
+            <h3 class="step-name">Implement</h3>
+            <p class="step-line">Support system configuration, UAT, and adoption.</p>
+          </li>
+          <li class="step-cell">
+            <span class="step-index">06</span>
+            <h3 class="step-name">Evaluate</h3>
+            <p class="step-line">Measure operational adherence against KPIs.</p>
+          </li>
+          <li class="step-cell">
+            <span class="step-index">07</span>
+            <h3 class="step-name">Improve</h3>
+            <p class="step-line">Sustain governance and continuous refinement.</p>
+          </li>
+        </ol>
+
+        <div class="tools-wrap reveal">
+          <span class="tools-caption">Enabling Tools &amp; Platforms</span>
+          <div class="tools-list">
+            <span class="tool-pill">ERPNext</span>
+            <span class="tool-pill">Frappe Framework</span>
+            <span class="tool-pill">Microsoft Power BI</span>
+            <span class="tool-pill">Microsoft Excel</span>
+            <span class="tool-pill">SQL</span>
+            <span class="tool-pill">Google Workspace</span>
+            <span class="tool-pill">HTML</span>
+            <span class="tool-pill">CSS</span>
+            <span class="tool-pill">JavaScript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Direct Contact & Recruiter CTA -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="section-label">Direct Outreach</span>
+          <h2 class="contact-heading">Let’s Build Better Business Processes.</h2>
+          <p class="contact-sub">
+            Available for Business Analyst, Business Process Management, and ERP Implementation roles or advisory discussions.
+          </p>
+        </div>
+
+        <div class="contact-cards reveal">
+          <article class="action-card featured">
+            <div>
+              <div class="action-kicker">Primary Network</div>
+              <div class="action-value">LinkedIn Profile</div>
+            </div>
+            <div class="action-footer">
+              <a href="https://www.linkedin.com/in/henri-caesar-bimantara-b78064248" target="_blank" rel="noopener noreferrer" class="btn-mini">
+                Open LinkedIn &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="action-card">
+            <div>
+              <div class="action-kicker">Direct Email</div>
+              <div class="action-value">henricaesarb@gmail.com</div>
+            </div>
+            <div class="action-footer">
+              <a href="mailto:henricaesarb@gmail.com" class="btn-mini">Send Email</a>
+              <button type="button" class="btn-mini outline" id="copyEmailBtn" data-email="henricaesarb@gmail.com">Copy Email</button>
+            </div>
+          </article>
+
+          <article class="action-card">
+            <div>
+              <div class="action-kicker">Code &amp; Documentation</div>
+              <div class="action-value">github.com/henricaesar</div>
+            </div>
+            <div class="action-footer">
+              <a href="https://github.com/henricaesar" target="_blank" rel="noopener noreferrer" class="btn-mini outline">
+                View GitHub &nearr;
+              </a>
+            </div>
+          </article>
+
+          <article class="action-card">
+            <div>
+              <div class="action-kicker">Executive Profile Summary</div>
+              <div class="action-value">Print / Save PDF</div>
+            </div>
+            <div class="action-footer">
+              <button type="button" class="btn-mini" id="openCvBtn">Open CV Summary</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Minimalist Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; <span id="yearNow"></span> Henri Caesar Bimantara. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#competencies">Competencies</a>
+        <a href="#work">Selected Work</a>
+        <a href="#top">Back to Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Print-Ready Executive CV Overlay -->
+  <div class="modal-overlay" id="cvModal" role="dialog" aria-modal="true" aria-labelledby="cvHeading" aria-hidden="true">
+    <div class="modal-box">
+      <div class="modal-bar no-print">
+        <span class="section-label" id="cvHeading" style="margin-bottom: 0;">Executive Profile Summary</span>
+        <div style="display: flex; gap: 0.6rem;">
+          <button type="button" class="btn-mini" id="printCvBtn">Print / Save PDF</button>
+          <button type="button" class="btn-mini outline" id="closeCvBtn">Close</button>
+        </div>
+      </div>
+
+      <div class="cv-paper">
+        <div class="cv-top">
+          <div>
+            <h2 class="cv-title">Henri Caesar Bimantara</h2>
+            <p class="cv-subtitle">Business Analyst &middot; Business Process Management &middot; ERP Implementation &middot; Process Improvement</p>
+          </div>
+          <div class="cv-meta">
+            <div>henricaesarb@gmail.com</div>
+            <div>linkedin.com/in/henri-caesar-bimantara-b78064248</div>
+            <div>github.com/henricaesar</div>
+            <div>Greater Jakarta &amp; Bekasi, Indonesia</div>
+          </div>
+        </div>
+
+        <div class="cv-sec">
+          <h3 class="cv-sec-title">Executive Summary</h3>
+          <p style="font-size: 0.87rem; color: var(--slate); line-height: 1.55;">
+            Business Analyst specializing in Business Process Management, ERPNext implementation, and operational improvement. Grounded in warehouse, inventory, and logistics operations, bridging cross-functional teams across Engineering, Procurement, Construction, PPIC, Production, Warehouse, Logistics, and Finance &amp; Accounting.
+          </p>
+        </div>
+
+        <div class="cv-sec">
+          <h3 class="cv-sec-title">Career Background</h3>
+          <ul class="cv-bullets">
+            <li><strong>PT Prima Unggul Persada (ERP Implementation &amp; Business Analysis):</strong> Leading cross-functional business requirements engineering, As-Is and To-Be process mapping, authorization matrix design, procurement-to-inventory integration, and post-Go-Live ERPNext stabilization across EPC and manufacturing operations.</li>
+            <li><strong>Operational Supply Chain Foundation (Warehouse, Inventory &amp; Logistics):</strong> Practical domain mastery across manufacturing and distribution environments (PT Kalden Indonesia, PT Buwon Vina Indonesia, PT Indonesia Epson Industry), managing inventory accuracy, material flow, and daily operations on ERP, SAP, WMS, and CEISA platforms.</li>
+            <li><strong>Universitas Pelita Bangsa (Information Technology):</strong> Computer Systems, Networking, and Telecommunications, combining enterprise infrastructure knowledge with business systems analysis.</li>
+          </ul>
+        </div>
+
+        <div class="cv-sec cv-grid-two">
+          <div>
+            <h3 class="cv-sec-title">Core Competencies</h3>
+            <ul class="cv-bullets">
+              <li><strong>Business Analysis:</strong> Requirements Engineering, Stakeholder &amp; Gap Analysis, Business Rules, Business Case Development</li>
+              <li><strong>BPM:</strong> End-to-End Mapping, As-Is and To-Be Design, SOP Development, Standardization, Governance</li>
+              <li><strong>ERP Implementation:</strong> ERPNext Configuration, Functional Specs, Approval Matrices, Master Data, UAT &amp; Go-Live</li>
+              <li><strong>Process &amp; Data:</strong> DMAIC, Root Cause &amp; Bottleneck Analysis, KPI Definition, Inventory Variance, Power BI</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3 class="cv-sec-title">Key Initiatives &amp; Tools</h3>
+            <ul class="cv-bullets">
+              <li>Enterprise ERPNext Implementation &amp; Go-Live (Implemented)</li>
+              <li>EPC Business Process Integration: RAB, RAP, APP, BOM, Project Cost Control (Process Design)</li>
+              <li>Procurement to Inventory Traceability (Implemented)</li>
+              <li>Inventory Analysis &amp; Operational Visibility (Analytical Practice)</li>
+              <li><strong>Tools:</strong> ERPNext, Frappe Framework, Power BI, Excel, SQL, Google Workspace, HTML, CSS, JavaScript</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-msg" id="toastMsg" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      const yearEl = document.getElementById("yearNow");
+      if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+      const toastEl = document.getElementById("toastMsg");
+      let toastTimer = null;
+      function showToast(text) {
+        if (!toastEl) return;
+        toastEl.textContent = text;
+        toastEl.classList.add("show");
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toastEl.classList.remove("show"), 2600);
+      }
+
+      /* Mobile Navigation */
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileNav = document.getElementById("mobileNav");
+      if (menuToggle && mobileNav) {
+        menuToggle.addEventListener("click", () => {
+          const isOpen = mobileNav.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+          mobileNav.setAttribute("aria-hidden", String(!isOpen));
+          document.body.style.overflow = isOpen ? "hidden" : "";
+        });
+
+        mobileNav.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            mobileNav.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+            mobileNav.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+          });
+        });
+      }
+
+      /* Subtle Scroll Reveal */
+      const reveals = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        reveals.forEach((el) => observer.observe(el));
+      } else {
+        reveals.forEach((el) => el.classList.add("visible"));
+      }
+
+      /* Active Navigation Link */
+      const sections = document.querySelectorAll("section[id]");
+      const navLinks = document.querySelectorAll(".nav-links .nav-link");
+      window.addEventListener(
+        "scroll",
+        () => {
+          const y = window.scrollY + 130;
+          let activeId = "";
+          sections.forEach((sec) => {
+            if (y >= sec.offsetTop && y < sec.offsetTop + sec.offsetHeight) {
+              activeId = sec.id;
+            }
+          });
+          navLinks.forEach((a) => {
+            a.classList.toggle("active", a.getAttribute("href") === `#${activeId}`);
+          });
+        },
+        { passive: true }
+      );
+
+      /* Selected Work Filter */
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const workCards = document.querySelectorAll(".work-card");
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const category = btn.getAttribute("data-filter");
+          filterBtns.forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+
+          workCards.forEach((card) => {
+            const cardCat = card.getAttribute("data-category");
+            const show = category === "all" || cardCat === category;
+            card.classList.toggle("hidden", !show);
+          });
+        });
+      });
+
+      /* Executive CV Modal */
+      const cvModal = document.getElementById("cvModal");
+      const openCvBtn = document.getElementById("openCvBtn");
+      const closeCvBtn = document.getElementById("closeCvBtn");
+      const printCvBtn = document.getElementById("printCvBtn");
+
+      function openCv() {
+        if (!cvModal) return;
+        cvModal.classList.add("open");
+        cvModal.setAttribute("aria-hidden", "false");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeCv() {
+        if (!cvModal) return;
+        cvModal.classList.remove("open");
+        cvModal.setAttribute("aria-hidden", "true");
+        document.body.style.overflow = "";
+      }
+
+      if (openCvBtn) openCvBtn.addEventListener("click", openCv);
+      if (closeCvBtn) closeCvBtn.addEventListener("click", closeCv);
+      if (cvModal) {
+        cvModal.addEventListener("click", (e) => {
+          if (e.target === cvModal) closeCv();
+        });
+      }
+      if (printCvBtn) {
+        printCvBtn.addEventListener("click", () => window.print());
+      }
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && cvModal && cvModal.classList.contains("open")) {
+          closeCv();
+        }
+      });
+
+      /* One-Click Copy Email */
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      if (copyEmailBtn) {
+        copyEmailBtn.addEventListener("click", () => {
+          const email = copyEmailBtn.getAttribute("data-email") || "henricaesarb@gmail.com";
+          const ta = document.createElement("textarea");
+          ta.value = email;
+          ta.setAttribute("readonly", "");
+          ta.style.position = "fixed";
+          ta.style.opacity = "0";
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand("copy");
+            showToast("Email copied: " + email);
+          } catch (err) {
+            showToast(email);
+          }
+          document.body.removeChild(ta);
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
